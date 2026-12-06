@@ -7,7 +7,7 @@ public class Conexion {
     // 1. Definimos las credenciales de tu base de datos XAMPP
    private static final String URL = "jdbc:mysql://localhost:3307/trueline_db";
 private static final String USER = "root";
-private static final String PASSWORD = "1234";;
+private static final String PASSWORD = "1234";
 
     // 2. Método para establecer la conexión
     public Connection conectar() {
